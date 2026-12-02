@@ -1,56 +1,25 @@
-
 # Safenv
 
-A command line tool to ensure safety of your environment variables. You must run the command for the project folder, not subfolders
+Safenv checks your project's `.gitignore` for `.env` so environment files are less likely to be committed.
 
+## Install
 
-## Authors
+Requires Python 3.11 or later.
 
-- [@Abdulsamad Adeosun](https://www.github.com/adeosunabdulsamad)
+```sh
+pip install safenv
+```
 
+## Use
 
+Run from the project root:
 
-
-[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/) 
-
-![Version](https://img.shields.io/badge/version-1.0.0-blue
-)
-
-
-## Usage/Examples
-
-```python
+```sh
 safenv safe-env
-
 ```
 
-
-## Installation
-
-To install this model run
-
-```bash
-  pip install safenv
-```
-
-
-## Feedback
-
-If you have any feedback, please reach out to me at adeosunabdulsamad25@gmail.com
-
-
-
-
+If a `.gitignore` exists, Safenv adds `.env` when it is missing. If there is no `.gitignore`, it prompts for your project's language and downloads a matching template.
 
 ## License
 
-[MIT](https://choosealicense.com/licenses/mit/)
-
-
-## Contributing
-
-Contributions are always welcome!
-
-See `contributing.md` for ways to get started.
-
-Please adhere to this project's `code of conduct`.
+[MIT](LICENSE)
