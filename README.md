@@ -18,8 +18,8 @@ Run from the project root:
 safenv safe-env
 ```
 
-If a `.gitignore` exists, Safenv adds `.env` when it is missing. If there is no `.gitignore`, it prompts for your project's language and downloads a matching template.
+With one `.gitignore`, Safenv adds `.env` if it is missing. Without one, it prompts for your project's language and downloads a matching template. If multiple `.gitignore` files are found, Safenv reports them without modifying them.
 
 ## License
 
-[MIT](LICENSE)
+MIT
